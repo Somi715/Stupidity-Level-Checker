@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stupidity Level Checker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- AUDIO -->
+
+<audio id="buttonSound" src="button-music.mpeg"></audio>
+<audio id="bgMusic" src="bg-music.mpeg" loop></audio>
+<audio id="logicMusic" src="logic-master-music.mpeg"></audio>
+<audio id="chaosMusic" src="chaos-generator-music.mpeg"></audio>
+<audio id="proMusic" src="professional-bg.acc"></audio>
+
+
+<!-- NAVBAR -->
+
+<header>
+
+<div class="logo-area">
+
+<img src="logo.png" alt="logo">
+
+<h2>Stupidity Level Checker</h2>
+
+</div>
+
+</header>
+
+
+<!-- WELCOME SCREEN -->
+
+<section id="welcomeScreen">
+
+<div class="overlay">
+
+<h1>
+CHECK YOUR
+<span>STUPIDITY LEVEL</span>
+</h1>
+
+<p>
+Answer random questions and discover your true stupidity level.
+</p>
+
+<button id="startBtn">
+START QUIZ
+</button>
+
+<div class="score-box">
+
+<p>
+🏆 Highest Score:
+<span id="highScore">
+0
+</span>%
+</p>
+
+<p>
+📈 Previous Attempt:
+<span id="previousScore">
+0
+</span>%
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- QUIZ SCREEN -->
+
+<section id="quizScreen" class="hidden">
+
+<div class="quiz-container">
+
+<div class="top">
+
+<p id="questionCount">
+Question 1 / 10
+</p>
+
+<div class="progress">
+
+<div id="progressFill"></div>
+
+</div>
+
+</div>
+
+
+<div class="question-box">
+
+<h2 id="questionText">
+Question appears here
+</h2>
+
+</div>
+
+
+<div id="optionsContainer">
+
+<button class="option"></button>
+<button class="option"></button>
+<button class="option"></button>
+<button class="option"></button>
+
+</div>
+
+
+<div class="controls">
+
+<button id="explainBtn">
+
+Explain Why My Answer Was Stupid 😂
+
+</button>
+
+<button id="nextBtn">
+
+Next ➜
+
+</button>
+
+</div>
+
+
+<div id="explanationBox">
+
+Choose an answer first 😭
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RESULT SCREEN -->
+
+<section id="resultScreen" class="hidden">
+
+<div class="result-card">
+
+<div class="result-image">
+
+<img
+id="resultImage"
+src=""
+alt="result">
+
+</div>
+
+
+<h1 id="resultTitle">
+
+Result
+
+</h1>
+
+
+<div class="meter">
+
+<div id="meterFill">
+
+0%
+
+</div>
+
+</div>
+
+
+<h2 id="scoreText">
+
+0%
+
+</h2>
+
+
+<p id="resultDescription">
+
+Description
+
+</p>
+
+
+<button id="restartBtn">
+
+Try Again
+
+</button>
+
+</div>
+
+</section>
+
+
+<!-- CONFETTI -->
+
+<div id="confettiContainer">
+
+</div>
+
+
+<script src="questions.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
